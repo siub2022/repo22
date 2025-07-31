@@ -1,0 +1,14 @@
+# Ignore environment files
+.env
+.env*
+
+# Ignore Java class files
+*.class
+
+# Ignore build folders
+target/
+bin/
+
+# Ignore IDE files
+.vscode/
+.idea/
